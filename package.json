@@ -1,0 +1,30 @@
+{
+  "name": "drizzle-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.11.1",
+  "dependencies": {
+    "@apollo/server": "^5.4.0",
+    "@libsql/client": "^0.17.0",
+    "dotenv": "^17.2.4",
+    "drizzle-graphql": "^0.8.5",
+    "drizzle-orm": "^0.45.1",
+    "graphql": "^16.12.0",
+    "graphql-yoga": "^5.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "drizzle-kit": "^0.31.9",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

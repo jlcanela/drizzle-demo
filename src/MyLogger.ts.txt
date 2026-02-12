@@ -1,0 +1,10 @@
+import { Logger } from 'drizzle-orm/logger';
+import { drizzle } from 'drizzle-orm/libsql';
+import * as dbSchema from './db/schema.ts';
+
+export class MyLogger implements Logger {
+  logQuery(query: string, params: unknown[]): void {
+    console.debug('[SQL]', query, params);
+    // or send to pino/winston/etc.
+  }
+}
